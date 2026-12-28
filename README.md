@@ -25,4 +25,4 @@ npm run build && npm start   # production (PM2 on the VPS runs `next start -p 30
 
 ## Deploy
 - Client preview: Vercel at https://littleflower-school.vercel.app with `DATA_MODE=demo`, `NEXT_PUBLIC_SITE_URL`, `SESSION_SECRET` (32+ chars). Demo is `noindex`.
-- Launch: VPS + PM2 + Nginx at https://littleflowerintschool.com, see `littleflower-back/docs/DEPLOY.md` (never `output: 'export'`).
+- Launch: VPS + PM2 + Nginx at https://lfischool.com, see `littleflower-back/docs/DEPLOY.md` (never `output: 'export'`).
